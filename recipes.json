@@ -1,5 +1,46 @@
 [
  {
+  "slug": "rice-cooker-bibimbap",
+  "url": "recipes/rice-cooker-bibimbap.html",
+  "title": "Rice Cooker Bibimbap",
+  "description": "Bibimbap made in a rice cooker: marinated steak, vegetables and eggs are layered over rice cooked in mushroom broth, then served with a gochujang bibim sauce.",
+  "yield": "2 servings",
+  "mealType": "Dinner",
+  "cuisine": "Korean",
+  "keywords": [
+   "high-protein"
+  ],
+  "minutes": null,
+  "added": "2026-11-29",
+  "ingredients": [
+   "5 dried shiitake mushrooms, soaked and sliced",
+   "1 carrot, thinly sliced",
+   "1/2 cup bean sprouts",
+   "1/2 cup spinach",
+   "150 g short grain rice",
+   "1 cup mushroom dashi (or just water)",
+   "2 large eggs",
+   "1 spray olive oil",
+   "1/2 lb steak, sliced",
+   "1 Tbsp soy sauce",
+   "1 Tbsp oyster sauce",
+   "3 tsp sugar",
+   "1 tsp sesame oil",
+   "2 garlic cloves, finely minced",
+   "2 Tbsp gochujang",
+   "1 Tbsp sugar",
+   "1 Tbsp sesame oil",
+   "1 tsp rice vinegar",
+   "1 garlic clove, grated or finely minced",
+   "1 tsp sesame seeds"
+  ],
+  "calories": 814,
+  "protein": 38,
+  "fiber": 3,
+  "carbs": 93,
+  "fat": 33
+ },
+ {
   "slug": "mcgriddle-protein-biscuits",
   "url": "recipes/mcgriddle-protein-biscuits.html",
   "title": "McGriddle Protein Biscuits",
