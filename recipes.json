@@ -1,5 +1,39 @@
 [
  {
+  "slug": "mcgriddle-protein-biscuits",
+  "url": "recipes/mcgriddle-protein-biscuits.html",
+  "title": "McGriddle Protein Biscuits",
+  "description": "Breakfast sausage, sharp cheddar, and maple are baked into a hand-held biscuit with 18 g of protein each. No protein powder, and gluten-free.",
+  "yield": "8 biscuits (or 6 large)",
+  "mealType": "Breakfast",
+  "cuisine": "American",
+  "keywords": [
+   "meal-prep",
+   "freezer-friendly"
+  ],
+  "minutes": 25,
+  "added": "2026-11-29",
+  "ingredients": [
+   "1 lb ground turkey breakfast sausage",
+   "3 eggs",
+   "3 tbsp maple syrup",
+   "1 cup sharp cheddar, freshly grated",
+   "1/2 cup almond flour",
+   "1/2 cup oat flour (certified gluten-free if needed)",
+   "2 tsp baking powder",
+   "1/4 tsp salt",
+   "1/2 tsp black pepper",
+   "1 tsp melted butter",
+   "1 tsp maple syrup",
+   "1/2 tsp red pepper flakes (optional)"
+  ],
+  "calories": 291,
+  "protein": 18,
+  "fiber": 1,
+  "carbs": 13,
+  "fat": 19
+ },
+ {
   "slug": "mini-potato-crust-quiches",
   "url": "recipes/mini-potato-crust-quiches.html",
   "title": "Mini Potato Crust Quiches",
