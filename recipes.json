@@ -1,5 +1,33 @@
 [
  {
+  "slug": "miso-salmon-rice",
+  "url": "recipes/miso-salmon-rice.html",
+  "title": "Miso Salmon Rice",
+  "description": "An easy, light rice cooker meal: salmon and sliced onion cook on top of the rice with a sweet miso glaze.",
+  "yield": "4 servings",
+  "mealType": "Dinner",
+  "cuisine": "Japanese",
+  "keywords": [
+   "high-protein"
+  ],
+  "minutes": null,
+  "added": "2026-12-01",
+  "ingredients": [
+   "300 g uncooked rice",
+   "Water, usual amount for cooking the rice",
+   "16 oz salmon fillet",
+   "1/2 onion, thinly sliced",
+   "2 1/2 Tbsp miso",
+   "2 Tbsp mirin",
+   "1/2 Tbsp sugar"
+  ],
+  "calories": 557,
+  "protein": 30,
+  "fiber": 2,
+  "carbs": 69,
+  "fat": 16
+ },
+ {
   "slug": "rice-cooker-bibimbap",
   "url": "recipes/rice-cooker-bibimbap.html",
   "title": "Rice Cooker Bibimbap",
